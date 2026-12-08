@@ -12,6 +12,8 @@
     "JP vless-06",
     "JP vless-07",
     "JP vless-08",
+    "JP vless-09",
+    "JP vless-10",
     "JP shadowsocks-01",
     "JP shadowsocks-02",
     "JP shadowsocks-03",
@@ -70,21 +72,17 @@
     "JP shadowsocks-56",
     "JP shadowsocks-57",
     "JP shadowsocks-58",
-    "HK vless-09",
-    "SG vless-10",
     "SG vless-11",
     "SG vless-12",
     "SG vless-13",
-    "SG vless-14",
+    "KR vless-14",
     "SG vless-15",
-    "HK vless-16",
-    "HK vless-17",
-    "KR vless-18",
+    "KR vless-16",
+    "SG vless-17",
+    "SG vless-18",
     "SG vless-19",
     "SG vless-20",
-    "SG vless-21",
-    "KR vless-22",
-    "SG vless-23",
+    "HK vless-21",
     "HK trojan-01",
     "SG shadowsocks-59",
     "SG shadowsocks-60",
@@ -96,8 +94,10 @@
     "SG shadowsocks-65",
     "SG vmess-02",
     "KR shadowsocks-66",
-    "AU vless-24",
+    "VN vless-22",
+    "AU vless-23",
     "IN shadowsocks-67",
+    "JP vless-24",
     "JP vless-25",
     "JP vless-26",
     "JP vless-27",
@@ -107,10 +107,6 @@
     "JP vless-31",
     "JP vless-32",
     "JP vless-33",
-    "JP vless-34",
-    "JP vless-35",
-    "JP vless-36",
-    "JP vless-37",
     "JP trojan-02",
     "JP trojan-03",
     "JP trojan-04",
@@ -133,7 +129,7 @@
     "JP trojan-21",
     "JP trojan-22",
     "JP trojan-23",
-    "JP trojan-24",
+    "JP vless-34",
     "JP vmess-03",
     "JP vmess-04",
     "JP vmess-05",
@@ -144,6 +140,10 @@
     "JP shadowsocks-71",
     "JP shadowsocks-72",
     "JP shadowsocks-73",
+    "JP shadowsocks-74",
+    "JP shadowsocks-75",
+    "JP shadowsocks-76",
+    "JP shadowsocks-77",
     "AUTO"
    ]
   },
@@ -159,6 +159,8 @@
     "JP vless-06",
     "JP vless-07",
     "JP vless-08",
+    "JP vless-09",
+    "JP vless-10",
     "JP shadowsocks-01",
     "JP shadowsocks-02",
     "JP shadowsocks-03",
@@ -217,21 +219,17 @@
     "JP shadowsocks-56",
     "JP shadowsocks-57",
     "JP shadowsocks-58",
-    "HK vless-09",
-    "SG vless-10",
     "SG vless-11",
     "SG vless-12",
     "SG vless-13",
-    "SG vless-14",
+    "KR vless-14",
     "SG vless-15",
-    "HK vless-16",
-    "HK vless-17",
-    "KR vless-18",
+    "KR vless-16",
+    "SG vless-17",
+    "SG vless-18",
     "SG vless-19",
     "SG vless-20",
-    "SG vless-21",
-    "KR vless-22",
-    "SG vless-23",
+    "HK vless-21",
     "HK trojan-01",
     "SG shadowsocks-59",
     "SG shadowsocks-60",
@@ -243,8 +241,10 @@
     "SG shadowsocks-65",
     "SG vmess-02",
     "KR shadowsocks-66",
-    "AU vless-24",
+    "VN vless-22",
+    "AU vless-23",
     "IN shadowsocks-67",
+    "JP vless-24",
     "JP vless-25",
     "JP vless-26",
     "JP vless-27",
@@ -254,10 +254,6 @@
     "JP vless-31",
     "JP vless-32",
     "JP vless-33",
-    "JP vless-34",
-    "JP vless-35",
-    "JP vless-36",
-    "JP vless-37",
     "JP trojan-02",
     "JP trojan-03",
     "JP trojan-04",
@@ -280,7 +276,7 @@
     "JP trojan-21",
     "JP trojan-22",
     "JP trojan-23",
-    "JP trojan-24",
+    "JP vless-34",
     "JP vmess-03",
     "JP vmess-04",
     "JP vmess-05",
@@ -290,7 +286,11 @@
     "JP shadowsocks-70",
     "JP shadowsocks-71",
     "JP shadowsocks-72",
-    "JP shadowsocks-73"
+    "JP shadowsocks-73",
+    "JP shadowsocks-74",
+    "JP shadowsocks-75",
+    "JP shadowsocks-76",
+    "JP shadowsocks-77"
    ],
    "url": "https://www.gstatic.com/generate_204",
    "interval": "15m",
@@ -303,6 +303,27 @@
   {
    "type": "vless",
    "tag": "JP vless-01",
+   "server": "23.175.24.80",
+   "server_port": 443,
+   "uuid": "1666cdd5-b83f-4dfd-bc46-3af4325e5d87",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.apple.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE",
+     "short_id": "9c29d5bf24cadfba"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "safari"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "JP vless-02",
    "server": "158.101.151.157",
    "server_port": 443,
    "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
@@ -323,7 +344,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-02",
+   "tag": "JP vless-03",
    "server": "23.175.24.78",
    "server_port": 443,
    "uuid": "a725456f-d38d-40f7-933b-eb477a25731e",
@@ -344,28 +365,28 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-03",
-   "server": "31.76.91.98",
+   "tag": "JP vless-04",
+   "server": "23.175.24.62",
    "server_port": 443,
-   "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+   "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "fuji.etherhub.cc",
+    "server_name": "www.apple.com",
     "reality": {
      "enabled": true,
-     "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
-     "short_id": "bd6f67b6b2152b45"
+     "public_key": "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU",
+     "short_id": "a63367d06006b716"
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "safari"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "JP vless-04",
+   "tag": "JP vless-05",
    "server": "116.206.93.33",
    "server_port": 443,
    "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
@@ -381,26 +402,6 @@
     "utls": {
      "enabled": true,
      "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "JP vless-05",
-   "server": "46.250.250.149",
-   "server_port": 2053,
-   "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-     "short_id": "1ae3e2a180b2e0f8"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "ios"
     }
    }
   },
@@ -426,15 +427,59 @@
    }
   },
   {
+   "type": "vless",
    "tag": "JP vless-07",
-   "server": "104.18.153.10",
+   "server": "46.250.250.149",
+   "server_port": 2053,
+   "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+     "short_id": "1ae3e2a180b2e0f8"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "JP vless-08",
+   "server": "jp.075661.xyz",
+   "server_port": 46935,
+   "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "yahoo.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
+     "short_id": "e582410c5e3ccd68"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    }
+   }
+  },
+  {
+   "tag": "JP vless-09",
+   "server": "188.114.98.0",
    "server_port": 443,
    "type": "vless",
    "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
    "packet_encoding": "xudp",
    "tls": {
     "enabled": true,
-    "server_name": "jp3.yohototo.top"
+    "server_name": "jp3.yohototo.top",
+    "alpn": [
+     "http/1.1"
+    ]
    },
    "transport": {
     "type": "ws",
@@ -445,8 +490,8 @@
    }
   },
   {
-   "tag": "JP vless-08",
-   "server": "104.19.33.25",
+   "tag": "JP vless-10",
+   "server": "104.19.12.94",
    "server_port": 443,
    "type": "vless",
    "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
@@ -457,7 +502,7 @@
    },
    "transport": {
     "type": "ws",
-    "path": "/tyxyws",
+    "path": "/tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI",
     "headers": {
      "Host": "jp3.yohototo.top"
     }
@@ -490,7 +535,7 @@
   {
    "type": "shadowsocks",
    "tag": "JP shadowsocks-04",
-   "server": "8.216.19.169",
+   "server": "8.211.131.30",
    "server_port": 5555,
    "method": "aes-256-gcm",
    "password": "123456"
@@ -498,94 +543,6 @@
   {
    "type": "shadowsocks",
    "tag": "JP shadowsocks-05",
-   "server": "8.216.18.170",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-06",
-   "server": "47.74.0.207",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-07",
-   "server": "8.209.221.183",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-08",
-   "server": "8.216.8.185",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-09",
-   "server": "8.216.14.14",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-10",
-   "server": "8.216.5.230",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-11",
-   "server": "8.216.3.160",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-12",
-   "server": "8.216.17.52",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-13",
-   "server": "8.209.253.213",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-14",
-   "server": "8.216.7.10",
-   "server_port": 6666,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-15",
-   "server": "8.216.9.15",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-16",
    "server": "8.216.6.223",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -593,63 +550,15 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-17",
-   "server": "8.209.236.2",
+   "tag": "JP shadowsocks-06",
+   "server": "8.216.4.158",
    "server_port": 5555,
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-18",
-   "server": "8.216.18.139",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-19",
-   "server": "8.209.199.75",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-20",
-   "server": "8.209.196.11",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-21",
-   "server": "8.211.174.191",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-22",
-   "server": "8.216.17.189",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-23",
-   "server": "8.216.5.89",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-24",
+   "tag": "JP shadowsocks-07",
    "server": "8.209.249.205",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -657,7 +566,71 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-25",
+   "tag": "JP shadowsocks-08",
+   "server": "8.216.17.52",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-09",
+   "server": "8.211.130.59",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-10",
+   "server": "8.216.8.185",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-11",
+   "server": "47.245.54.15",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-12",
+   "server": "8.216.15.30",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-13",
+   "server": "8.216.15.46",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-14",
+   "server": "8.216.9.142",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-15",
+   "server": "8.216.11.25",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-16",
    "server": "8.216.9.41",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -665,31 +638,15 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-26",
-   "server": "8.209.249.190",
+   "tag": "JP shadowsocks-17",
+   "server": "8.216.8.0",
    "server_port": 5555,
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-27",
-   "server": "8.216.9.190",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-28",
-   "server": "8.216.16.102",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-29",
+   "tag": "JP shadowsocks-18",
    "server": "8.209.236.164",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -697,55 +654,15 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-30",
-   "server": "47.91.15.175",
+   "tag": "JP shadowsocks-19",
+   "server": "47.91.29.60",
    "server_port": 5555,
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-31",
-   "server": "8.216.16.98",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-32",
-   "server": "8.211.128.146",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-33",
-   "server": "8.216.17.19",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-34",
-   "server": "8.216.18.167",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-35",
-   "server": "8.216.6.19",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-36",
+   "tag": "JP shadowsocks-20",
    "server": "8.216.8.84",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -753,62 +670,134 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-37",
-   "server": "ipv4.ap-northeast-1.aws.proxy.moslb.com",
-   "server_port": 8087,
-   "method": "chacha20-ietf-poly1305",
-   "password": "fuckfuckxjpgfw"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-38",
-   "server": "8.209.222.150",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-39",
-   "server": "8.216.7.48",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "tag": "JP shadowsocks-40",
-   "server": "47.74.40.77",
-   "server_port": 5555,
-   "type": "shadowsocks",
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "tag": "JP shadowsocks-41",
+   "tag": "JP shadowsocks-21",
    "server": "47.91.18.202",
    "server_port": 5555,
-   "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-42",
-   "server": "47.245.42.226",
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-22",
+   "server": "47.91.15.175",
    "server_port": 5555,
-   "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-43",
-   "server": "47.245.54.15",
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-23",
+   "server": "8.209.221.90",
    "server_port": 5555,
-   "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-44",
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-24",
+   "server": "8.209.196.11",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-25",
+   "server": "8.216.9.42",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-26",
+   "server": "8.211.132.94",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-27",
+   "server": "8.216.9.15",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-28",
+   "server": "8.216.5.230",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-29",
+   "server": "8.216.18.139",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-30",
+   "server": "8.216.1.127",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-31",
+   "server": "8.216.19.169",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-32",
+   "server": "8.209.249.190",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-33",
+   "server": "47.74.18.249",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-34",
+   "server": "8.209.221.183",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-35",
+   "server": "47.245.40.193",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-36",
+   "server": "8.216.9.151",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-37",
    "server": "8.216.18.189",
    "server_port": 5555,
    "type": "shadowsocks",
@@ -816,31 +805,15 @@
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-45",
-   "server": "8.216.9.154",
+   "tag": "JP shadowsocks-38",
+   "server": "8.209.199.75",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-46",
-   "server": "8.211.132.94",
-   "server_port": 5555,
-   "type": "shadowsocks",
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "tag": "JP shadowsocks-47",
-   "server": "8.216.9.217",
-   "server_port": 5555,
-   "type": "shadowsocks",
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "tag": "JP shadowsocks-48",
+   "tag": "JP shadowsocks-39",
    "server": "47.74.9.21",
    "server_port": 5555,
    "type": "shadowsocks",
@@ -848,55 +821,47 @@
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-49",
-   "server": "8.216.15.30",
+   "tag": "JP shadowsocks-40",
+   "server": "8.216.9.154",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-50",
-   "server": "47.245.32.129",
+   "tag": "JP shadowsocks-41",
+   "server": "8.211.174.191",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-51",
-   "server": "8.209.221.90",
+   "tag": "JP shadowsocks-42",
+   "server": "47.74.0.207",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-52",
-   "server": "8.216.4.146",
+   "tag": "JP shadowsocks-43",
+   "server": "8.216.0.168",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-53",
-   "server": "47.91.29.60",
+   "tag": "JP shadowsocks-44",
+   "server": "8.209.253.213",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-54",
-   "server": "8.216.9.151",
-   "server_port": 5555,
-   "type": "shadowsocks",
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "tag": "JP shadowsocks-55",
+   "tag": "JP shadowsocks-45",
    "server": "8.216.15.55",
    "server_port": 5555,
    "type": "shadowsocks",
@@ -904,7 +869,47 @@
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-56",
+   "tag": "JP shadowsocks-46",
+   "server": "8.216.9.217",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-47",
+   "server": "8.216.14.14",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-48",
+   "server": "8.216.17.19",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-49",
+   "server": "47.91.15.111",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-50",
+   "server": "8.216.4.146",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-51",
    "server": "8.209.198.176",
    "server_port": 5555,
    "type": "shadowsocks",
@@ -912,15 +917,47 @@
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-57",
-   "server": "47.91.16.50",
+   "tag": "JP shadowsocks-52",
+   "server": "8.216.3.160",
    "server_port": 5555,
    "type": "shadowsocks",
    "method": "aes-256-gcm",
    "password": "123456"
   },
   {
-   "tag": "JP shadowsocks-58",
+   "tag": "JP shadowsocks-53",
+   "server": "47.245.32.129",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-54",
+   "server": "47.245.42.226",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-55",
+   "server": "47.74.40.77",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-56",
+   "server": "8.216.14.94",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "tag": "JP shadowsocks-57",
    "server": "8.216.18.173",
    "server_port": 5555,
    "type": "shadowsocks",
@@ -928,29 +965,37 @@
    "password": "123456"
   },
   {
+   "tag": "JP shadowsocks-58",
+   "server": "8.216.17.189",
+   "server_port": 5555,
+   "type": "shadowsocks",
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
    "type": "vless",
-   "tag": "HK vless-09",
-   "server": "82.29.36.252",
+   "tag": "SG vless-11",
+   "server": "142.249.63.51",
    "server_port": 443,
-   "uuid": "df0afe5d-4300-43fa-ae10-fece8bc90ee4",
+   "uuid": "e627a516-1933-4eb0-aab9-8bc5083ddc7c",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "www.mtr.com.hk",
+    "server_name": "www.apple.com",
     "reality": {
      "enabled": true,
-     "public_key": "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U",
-     "short_id": ""
+     "public_key": "0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4",
+     "short_id": "75f8e8aa8cebf3d9"
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
+     "fingerprint": "chrome"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "SG vless-10",
+   "tag": "SG vless-12",
    "server": "47.84.226.221",
    "server_port": 443,
    "uuid": "49b91402-f8e3-4390-9d7b-b7eddc2684a4",
@@ -965,34 +1010,13 @@
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "SG vless-11",
-   "server": "206.206.78.36",
-   "server_port": 443,
-   "uuid": "e3f0c894-0f76-4683-a751-6a93da8fd14d",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.cloudflare.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ",
-     "short_id": "133a3f10a1581047"
-    },
-    "utls": {
-     "enabled": true,
      "fingerprint": "random"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "SG vless-12",
+   "tag": "SG vless-13",
    "server": "134.185.81.5",
    "server_port": 47881,
    "uuid": "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72",
@@ -1007,49 +1031,28 @@
     },
     "utls": {
      "enabled": true,
+     "fingerprint": "firefox"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "KR vless-14",
+   "server": "47.80.19.173",
+   "server_port": 2053,
+   "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "gateway.icloud.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms",
+     "short_id": "3c4041d3"
+    },
+    "utls": {
+     "enabled": true,
      "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "SG vless-13",
-   "server": "163.128.98.55",
-   "server_port": 443,
-   "uuid": "93e7a613-4c5a-432f-82c1-032535311a2a",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "i1RINvRzTeUwhv7zCWd6Id3VoNPy1EwDu23HvoFFaBI",
-     "short_id": "05fcabc8f30a6969"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "safari"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "SG vless-14",
-   "server": "163.128.98.104",
-   "server_port": 443,
-   "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
-     "short_id": "147ee475565ba91c"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "safari"
     }
    }
   },
@@ -1076,49 +1079,7 @@
   },
   {
    "type": "vless",
-   "tag": "HK vless-16",
-   "server": "156.226.168.221",
-   "server_port": 35193,
-   "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.apple.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
-     "short_id": "e8daed2d"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "HK vless-17",
-   "server": "38.207.178.28",
-   "server_port": 20086,
-   "uuid": "11a2709f-a1aa-4b97-9212-4d5cb0c83e53",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.paypal.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04",
-     "short_id": ""
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "KR vless-18",
+   "tag": "KR vless-16",
    "server": "151.245.106.49",
    "server_port": 2053,
    "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
@@ -1132,44 +1093,24 @@
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "firefox"
+     "fingerprint": "safari"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "SG vless-19",
-   "server": "144.172.85.49",
+   "tag": "SG vless-17",
+   "server": "206.206.78.36",
    "server_port": 443,
-   "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+   "uuid": "e3f0c894-0f76-4683-a751-6a93da8fd14d",
    "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "www.detik.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8",
-     "short_id": "c76239986946076a"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "SG vless-20",
-   "server": "103.106.229.177",
-   "server_port": 21002,
-   "uuid": "67952583-8572-42e1-943d-0602794f885b",
    "tls": {
     "enabled": true,
     "server_name": "www.cloudflare.com",
     "reality": {
      "enabled": true,
-     "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-     "short_id": "d9a6b52e98121db2"
+     "public_key": "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ",
+     "short_id": "133a3f10a1581047"
     },
     "utls": {
      "enabled": true,
@@ -1179,8 +1120,29 @@
   },
   {
    "type": "vless",
-   "tag": "SG vless-21",
-   "server": "510.150333.xyz",
+   "tag": "SG vless-18",
+   "server": "163.128.98.104",
+   "server_port": 443,
+   "uuid": "ea4aec36-df85-4369-b8f1-1d8da83ab1c7",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.apple.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs",
+     "short_id": "147ee475565ba91c"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "SG vless-19",
+   "server": "103.106.229.177",
    "server_port": 21001,
    "uuid": "67952583-8572-42e1-943d-0602794f885b",
    "tls": {
@@ -1193,23 +1155,23 @@
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "chrome"
+     "fingerprint": "random"
     }
    }
   },
   {
    "type": "vless",
-   "tag": "KR vless-22",
-   "server": "kr.kefenhuimin.com",
-   "server_port": 9001,
-   "uuid": "dda82e57-02c8-4d0b-9c6c-c2945e5509e5",
+   "tag": "SG vless-20",
+   "server": "510.150333.xyz",
+   "server_port": 21004,
+   "uuid": "67952583-8572-42e1-943d-0602794f885b",
    "tls": {
     "enabled": true,
-    "server_name": "www.apple.com",
+    "server_name": "www.cloudflare.com",
     "reality": {
      "enabled": true,
-     "public_key": "Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk",
-     "short_id": "458ff70ea97eeac2"
+     "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+     "short_id": "4e0418d648f86141"
     },
     "utls": {
      "enabled": true,
@@ -1219,18 +1181,18 @@
   },
   {
    "type": "vless",
-   "tag": "SG vless-23",
-   "server": "sg.075661.xyz",
-   "server_port": 47776,
-   "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
+   "tag": "HK vless-21",
+   "server": "156.226.168.221",
+   "server_port": 35193,
+   "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
    "flow": "xtls-rprx-vision",
    "tls": {
     "enabled": true,
-    "server_name": "yahoo.com",
+    "server_name": "www.apple.com",
     "reality": {
      "enabled": true,
-     "public_key": "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM",
-     "short_id": "d819a4be9016"
+     "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
+     "short_id": "e8daed2d"
     },
     "utls": {
      "enabled": true,
@@ -1348,7 +1310,27 @@
   },
   {
    "type": "vless",
-   "tag": "AU vless-24",
+   "tag": "VN vless-22",
+   "server": "kir3.crackerbinam.org",
+   "server_port": 56026,
+   "uuid": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+   "tls": {
+    "enabled": true,
+    "server_name": "www.cloudflare.com",
+    "reality": {
+     "enabled": true,
+     "public_key": "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls",
+     "short_id": "99676967e6867063"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "random"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "AU vless-23",
    "server": "46.250.240.80",
    "server_port": 2053,
    "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
@@ -1362,7 +1344,7 @@
     },
     "utls": {
      "enabled": true,
-     "fingerprint": "ios"
+     "fingerprint": "random"
     }
    }
   },
@@ -1376,7 +1358,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-25",
+   "tag": "JP vless-24",
    "server": "31.76.91.138",
    "server_port": 2087,
    "uuid": "309b0ce3-09a8-4883-bfe4-bd56e215be44",
@@ -1400,7 +1382,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-26",
+   "tag": "JP vless-25",
    "server": "139.162.91.209",
    "server_port": 443,
    "uuid": "3bab6a50-6e9e-49b7-b3cb-35a8b698c99e",
@@ -1427,7 +1409,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-27",
+   "tag": "JP vless-26",
    "server": "45.76.100.165",
    "server_port": 443,
    "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d",
@@ -1454,7 +1436,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-28",
+   "tag": "JP vless-27",
    "server": "jp-ak.astralweb.tech",
    "server_port": 443,
    "uuid": "5dc56757-458e-4df2-9e71-2a14ce47e8af",
@@ -1475,7 +1457,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-29",
+   "tag": "JP vless-28",
    "server": "139.162.91.137",
    "server_port": 443,
    "uuid": "5e6575a1-459c-4077-ac3d-92dea966ad7c",
@@ -1497,6 +1479,27 @@
     "path": "/ws",
     "headers": {
      "Host": "itunes.apple.com"
+    }
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "JP vless-29",
+   "server": "31.76.91.98",
+   "server_port": 443,
+   "uuid": "7072eeba-94fd-4fb3-92f2-a4506dd84cd8",
+   "flow": "xtls-rprx-vision",
+   "tls": {
+    "enabled": true,
+    "server_name": "fuji.etherhub.cc",
+    "reality": {
+     "enabled": true,
+     "public_key": "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg",
+     "short_id": "bd6f67b6b2152b45"
+    },
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
     }
    }
   },
@@ -1530,48 +1533,6 @@
   {
    "type": "vless",
    "tag": "JP vless-31",
-   "server": "140.238.55.215",
-   "server_port": 46935,
-   "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-     "short_id": "e582410c5e3ccd68"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "JP vless-32",
-   "server": "jp.075661.xyz",
-   "server_port": 46935,
-   "uuid": "7a87d516-058e-495a-bc09-e527178639b4",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "yahoo.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-     "short_id": "e582410c5e3ccd68"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "JP vless-33",
    "server": "172.105.197.24",
    "server_port": 443,
    "uuid": "81f4e114-5a60-41b5-9038-8d742380c84f",
@@ -1598,34 +1559,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-34",
-   "server": "139.162.91.247",
-   "server_port": 443,
-   "uuid": "8cfdacf8-e781-42f0-9872-8d1d22469de5",
-   "tls": {
-    "enabled": true,
-    "server_name": "itunes.apple.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8",
-     "short_id": "536d7739"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "chrome"
-    }
-   },
-   "transport": {
-    "type": "ws",
-    "path": "/ws",
-    "headers": {
-     "Host": "itunes.apple.com"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "JP vless-35",
+   "tag": "JP vless-32",
    "server": "139.162.91.182",
    "server_port": 443,
    "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
@@ -1652,28 +1586,7 @@
   },
   {
    "type": "vless",
-   "tag": "JP vless-36",
-   "server": "104.105.128.49",
-   "server_port": 443,
-   "uuid": "baaffec7-f844-484a-a7cb-8efa3d564305",
-   "flow": "xtls-rprx-vision",
-   "tls": {
-    "enabled": true,
-    "server_name": "amp-api-edge.apps.apple.com",
-    "reality": {
-     "enabled": true,
-     "public_key": "t4lqnfDZ4hu2dj3jvR7fvLOOuDX6QqnADfHi-ISJcyw",
-     "short_id": "30b3df1c7978b3d0"
-    },
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    }
-   }
-  },
-  {
-   "type": "vless",
-   "tag": "JP vless-37",
+   "tag": "JP vless-33",
    "server": "139.162.91.235",
    "server_port": 443,
    "uuid": "df11261b-e25e-4dd5-8f41-752e00d53f00",
@@ -1992,14 +1905,25 @@
    }
   },
   {
-   "type": "trojan",
-   "tag": "JP trojan-24",
-   "server": "193.123.160.109",
-   "server_port": 8443,
-   "password": "F3NzMNuYnG7akU2mSlBY",
+   "type": "vless",
+   "tag": "JP vless-34",
+   "server": "207.65.189.9",
+   "server_port": 443,
+   "uuid": "57715fc4-f787-4e90-9eb2-53fa515fbf37",
    "tls": {
     "enabled": true,
-    "server_name": "www.microsoft.com"
+    "server_name": "spsudu.pages.dev",
+    "utls": {
+     "enabled": true,
+     "fingerprint": "chrome"
+    }
+   },
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "spsudu.pages.dev"
+    }
    }
   },
   {
@@ -2082,14 +2006,6 @@
   {
    "type": "shadowsocks",
    "tag": "JP shadowsocks-68",
-   "server": "47.245.40.193",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-69",
    "server": "47.74.17.125",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -2097,15 +2013,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-70",
-   "server": "47.74.18.249",
-   "server_port": 5555,
-   "method": "aes-256-gcm",
-   "password": "123456"
-  },
-  {
-   "type": "shadowsocks",
-   "tag": "JP shadowsocks-71",
+   "tag": "JP shadowsocks-69",
    "server": "47.74.24.29",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -2113,7 +2021,7 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-72",
+   "tag": "JP shadowsocks-70",
    "server": "47.74.40.243",
    "server_port": 5555,
    "method": "aes-256-gcm",
@@ -2121,8 +2029,56 @@
   },
   {
    "type": "shadowsocks",
-   "tag": "JP shadowsocks-73",
+   "tag": "JP shadowsocks-71",
    "server": "47.74.41.139",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-72",
+   "server": "47.74.49.154",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-73",
+   "server": "47.91.16.50",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-74",
+   "server": "47.91.2.13",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-75",
+   "server": "8.209.197.190",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-76",
+   "server": "8.209.222.150",
+   "server_port": 5555,
+   "method": "aes-256-gcm",
+   "password": "123456"
+  },
+  {
+   "type": "shadowsocks",
+   "tag": "JP shadowsocks-77",
+   "server": "8.209.245.25",
    "server_port": 5555,
    "method": "aes-256-gcm",
    "password": "123456"

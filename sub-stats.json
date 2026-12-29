@@ -1,73 +1,73 @@
 {
-  "generated_at_utc": "2026-12-29T13:53:16Z",
+  "generated_at_utc": "2026-12-29T17:10:05Z",
   "sources": {
     "Eternity.txt": 200,
     "EternityAir.txt": 61,
     "sub_merge.txt": 4245,
-    "raw.githubusercontent.com": 8733,
+    "raw.githubusercontent.com": 8680,
     "radarhub.top": 500
   },
-  "raw_uris": 17793,
-  "parsed": 16647,
-  "safe": 15521,
-  "unique_exits": 7102,
-  "alive_exits": 2005,
-  "unlabeled_country": 709,
+  "raw_uris": 17608,
+  "parsed": 16462,
+  "safe": 15334,
+  "unique_exits": 7079,
+  "alive_exits": 1997,
+  "unlabeled_country": 708,
   "probe": {
     "enabled": true,
     "limit": 2200,
     "timeout_s": 2.0
   },
   "dropped": {
-    "weak_cipher": 578,
-    "plaintext": 1411,
+    "weak_cipher": 579,
+    "plaintext": 1405,
     "scheme_http": 127,
     "scheme_ssr": 57,
     "parse_error": 1,
-    "insecure_cert": 98,
-    "dup_exit": 8308,
-    "banned_cc": 111,
-    "tcp_dead": 195
+    "insecure_cert": 105,
+    "dup_exit": 8145,
+    "banned_cc": 110,
+    "tcp_dead": 203
   },
   "tiers": {
     "sub": {
       "nodes": 250,
       "default": "JP vless-01",
       "protocols": {
-        "vless": 137,
-        "shadowsocks": 45,
-        "vmess": 65,
-        "trojan": 3
+        "vless": 128,
+        "shadowsocks": 53,
+        "vmess": 67,
+        "trojan": 2
       },
       "countries": {
-        "JP": 38,
-        "HK": 14,
+        "JP": 50,
         "TW": 9,
-        "KR": 13,
-        "SG": 100,
+        "HK": 16,
+        "SG": 94,
+        "KR": 11,
         "MY": 6,
         "TH": 2,
-        "VN": 2,
+        "VN": 4,
         "PH": 7,
         "ID": 7,
-        "US": 52
+        "US": 44
       }
     },
     "sub-asia": {
       "nodes": 140,
       "default": "JP vless-01",
       "protocols": {
-        "vless": 77,
-        "shadowsocks": 37,
-        "vmess": 23,
-        "trojan": 3
+        "vless": 74,
+        "shadowsocks": 46,
+        "vmess": 18,
+        "trojan": 2
       },
       "countries": {
-        "JP": 38,
-        "HK": 9,
+        "JP": 50,
         "TW": 9,
-        "KR": 13,
-        "SG": 71
+        "HK": 15,
+        "SG": 56,
+        "KR": 10
       }
     },
     "sub-us": {
@@ -88,26 +88,26 @@
       },
       "countries": {
         "NL": 19,
-        "PL": 7,
-        "SE": 2,
-        "DE": 19,
-        "DK": 2,
+        "SE": 4,
         "GB": 19,
-        "AT": 2,
         "CH": 13,
+        "AT": 2,
+        "PL": 3,
+        "DK": 1,
         "TR": 1,
+        "DE": 19,
         "FR": 19,
         "RU": 1,
-        "BE": 17,
-        "IS": 2,
-        "RS": 2,
-        "IE": 3,
-        "EE": 3,
-        "LV": 2,
         "LU": 2,
+        "IS": 2,
+        "LV": 2,
         "LT": 2,
+        "IE": 3,
+        "EE": 2,
         "MD": 2,
-        "IT": 1
+        "BE": 9,
+        "RS": 2,
+        "ES": 13
       }
     }
   },

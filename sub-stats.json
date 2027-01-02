@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2027-01-02T01:31:35Z",
+  "generated_at_utc": "2027-01-02T03:22:14Z",
   "sources": {
     "Eternity.txt": 200,
     "EternityAir.txt": 61,
     "sub_merge.txt": 4439,
-    "raw.githubusercontent.com": 8570,
+    "raw.githubusercontent.com": 8583,
     "radarhub.top": 500
   },
-  "raw_uris": 17803,
-  "parsed": 16573,
-  "safe": 15425,
-  "unique_exits": 7043,
-  "alive_exits": 1974,
+  "raw_uris": 17871,
+  "parsed": 16641,
+  "safe": 15490,
+  "unique_exits": 7048,
+  "alive_exits": 1976,
   "unlabeled_country": 703,
   "probe": {
     "enabled": true,
@@ -19,55 +19,54 @@
     "timeout_s": 2.0
   },
   "dropped": {
-    "weak_cipher": 502,
+    "weak_cipher": 504,
     "plaintext": 1547,
     "scheme_http": 125,
     "scheme_ssr": 83,
     "parse_error": 1,
-    "insecure_cert": 120,
-    "dup_exit": 8264,
+    "insecure_cert": 121,
+    "dup_exit": 8324,
     "banned_cc": 118,
-    "tcp_dead": 226
+    "tcp_dead": 224
   },
   "tiers": {
     "sub": {
       "nodes": 250,
       "default": "JP vless-01",
       "protocols": {
-        "vless": 148,
-        "shadowsocks": 36,
+        "vless": 123,
+        "shadowsocks": 61,
         "vmess": 65,
         "trojan": 1
       },
       "countries": {
-        "JP": 56,
+        "JP": 78,
         "TW": 12,
-        "HK": 22,
-        "KR": 12,
+        "HK": 24,
+        "KR": 13,
         "SG": 80,
         "TH": 7,
-        "VN": 4,
+        "VN": 5,
         "MY": 6,
-        "ID": 8,
-        "PH": 7,
-        "US": 36
+        "ID": 7,
+        "PH": 8,
+        "US": 10
       }
     },
     "sub-asia": {
       "nodes": 140,
       "default": "JP vless-01",
       "protocols": {
-        "vless": 100,
-        "shadowsocks": 25,
-        "vmess": 14,
-        "trojan": 1
+        "vless": 92,
+        "shadowsocks": 38,
+        "vmess": 10
       },
       "countries": {
-        "JP": 56,
-        "TW": 8,
-        "HK": 18,
+        "JP": 78,
+        "TW": 6,
+        "HK": 14,
         "KR": 11,
-        "SG": 47
+        "SG": 31
       }
     },
     "sub-us": {
@@ -90,23 +89,23 @@
         "BG": 4,
         "PL": 7,
         "NL": 20,
-        "DE": 20,
-        "IT": 1,
         "FI": 1,
+        "IT": 1,
         "DK": 1,
+        "DE": 20,
         "EE": 3,
-        "CH": 8,
         "GB": 20,
+        "CH": 7,
         "FR": 20,
-        "SE": 1,
-        "IE": 3,
         "MD": 2,
         "IS": 2,
-        "LV": 1,
-        "LT": 2,
-        "RS": 2,
+        "LV": 2,
         "LU": 2,
-        "BE": 20
+        "RS": 2,
+        "LT": 2,
+        "IE": 3,
+        "BE": 20,
+        "SE": 1
       }
     }
   },
